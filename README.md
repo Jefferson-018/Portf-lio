@@ -2,8 +2,6 @@
 
 Bem-vindo ao repositório do meu currículo online! Este projeto foi desenvolvido para apresentar minha trajetória profissional, formação acadêmica e portfólio de projetos de forma interativa, moderna e responsiva.
 
-🔗 **Acesse o projeto online:** [Clique aqui para visualizar](https://seu-link-da-vercel-aqui.app)
-
 ## 📋 Sobre o Projeto
 
 Diferente de um currículo tradicional em PDF, este site serve como um **hub central** para meus projetos. Ele foi construído utilizando HTML5 Semântico e CSS3 Moderno, garantindo:
@@ -23,8 +21,8 @@ Diferente de um currículo tradicional em PDF, este site serve como um **hub cen
 
 Dentro deste currículo, destaco meus projetos principais de desenvolvimento Full Stack e Inteligência Artificial:
 
-1.  **🤖 Sistema de Agentes IA:** Plataforma para criação e orquestração de agentes autônomos integrados à API do Google Gemini.
-2.  **💰 MyWallet:** Aplicação Full Stack (React + Node.js) para controle financeiro pessoal.
+1.  **[🤖 Sistema de Agentes IA](https://github.com/Jefferson-018/sistema-agentes-ia):** Plataforma para criação e orquestração de agentes autônomos integrados à API do Google Gemini.
+2.  **[💰 MyWallet](https://github.com/Jefferson-018/mywallet-app):** Aplicação Full Stack (React + Node.js) para controle financeiro pessoal.
 
 ## 🚀 Como rodar localmente
 
@@ -32,7 +30,7 @@ Se quiser visualizar o código na sua máquina:
 
 1.  Clone este repositório:
     ```bash
-    git clone [https://github.com/Jefferson-018/meu-curriculo.git](https://github.com/Jefferson-018/meu-curriculo.git)
+    git clone [https://github.com/Jefferson-018/Portf-lio.git](https://github.com/Jefferson-018/Portf-lio.git)
     ```
 2.  Abra a pasta do projeto.
 3.  Abra o arquivo `index.html` em qualquer navegador.
